@@ -1,3 +1,5 @@
+package com.innowise.evgenii.logic;
+
 import com.innowise.evgenii.entities.*;
 import com.innowise.evgenii.logic.OrdersAnalyst;
 import org.junit.jupiter.api.BeforeEach;
